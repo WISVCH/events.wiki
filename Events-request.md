@@ -59,5 +59,8 @@
   ]
 }
 ```
-|**Error response**| |
-|**Notes**| |
+**Error response**
+`none`
+
+**Notes**
+

@@ -1,4 +1,4 @@
-On this wiki you can find the information about the CH events. CH Events consist out of ... parts:
+On this wiki you can find the information about the CH events. CH Events consist out of five parts:
 
 - **Core**: handles (almost) everything
 - **API**: now just for creating of products in the admin panel (expansion possible).
